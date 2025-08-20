@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Standard Meta Tags -->
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Netflix Clone Project (2025) by Abdul Rehman Khan: A modern, responsive recreation of the Netflix homepage using HTML, CSS, and JavaScript."/>
+<meta name="keywords" content="Netflix, Clone, HTML, CSS, JavaScript, Web Development, UI Design"/>
+<meta name="author" content="Abdul Rehman Khan"/>
+
+<!-- Social Media Meta Tags (Open Graph & Twitter Cards) -->
+<meta property="og:title" content="Netflix Clone Project by Abdul Rehman Khan"/>
+<meta property="og:description" content="Explore this 2025 Netflix Clone — a modern, responsive homepage built with HTML, CSS, and JavaScript."/>
+<meta property="og:image" content="logo.png"/>
+<meta property="og:url" content="#"/>
+<meta property="og:type" content="website"/>
+
+<!-- Twitter Card data -->
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Netflix Clone Project by Abdul Rehman Khan"/>
+<meta name="twitter:description" content="2025 Netflix Clone: a modern, responsive replica of the Netflix homepage."/>
+<meta name="twitter:image" content="logo.png"/>
+
+<!-- Favicons and Icons -->
+<link href="img/icon.png" rel="icon" type="image/png"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon"/>
+
+<!-- Additional Tags -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Netflix Clone by Abdul Rehman Khan - 2025</title>
+
+    <!-- Modern font for improved look and readability -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <header class="showcase">
+        <div class="showcase-top">
+            <img src="img/logo.png" alt="" />
+            <a href="#" class="btn btn-rounded">Sign In</a>
+        </div>
+        <div class="showcase-content">
+            <h1>Unlimited movies, TV shows, and more</h1>
+            <p>Plans for every budget. Cancel anytime.</p>
+            <form class="email-form" id="hero-email-form">
+                <input class="email-input" type="email" placeholder="Email address" aria-label="Email address" required>
+                <button type="submit" class="btn btn-xl">Get Started <i class="fa-solid fa-chevron-right btn-icon"></i></button>
+            </form>
+            <small class="form-caption">Ready to watch? Enter your email to create or restart your membership.</small>
+        </div>
+    </header>
+
+    <!-- Trending Carousel -->
+    <section class="spotlight">
+        <div class="container">
+            <div class="spotlight-header">
+                <h2>Trending Now</h2>
+                <div class="spotlight-controls">
+                    <button class="carousel-btn prev" data-target="trending-row" aria-label="Scroll left"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="carousel-btn next" data-target="trending-row" aria-label="Scroll right"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+            <div class="card-row" id="trending-row">
+                <a class="card" href="#" aria-label="Popular Pick">
+                    <img src="img/tab-content-2-1.png" alt="Popular Pick" loading="lazy">
+                    <span class="card-gradient"></span>
+                    <span class="card-title">Popular Pick</span>
+                </a>
+                <a class="card" href="#" aria-label="Top 10 Today">
+                    <img src="img/tab-content-2-2.png" alt="Top 10 Today" loading="lazy">
+                    <span class="card-gradient"></span>
+                    <span class="card-title">Top 10 Today</span>
+                </a>
+                <a class="card" href="#" aria-label="Fan Favorite">
+                    <img src="img/tab-content-2-3.png" alt="Fan Favorite" loading="lazy">
+                    <span class="card-gradient"></span>
+                    <span class="card-title">Fan Favorite</span>
+                </a>
+                <a class="card" href="#" aria-label="Binge-worthy">
+                    <img src="img/tab-content-2-1.png" alt="Binge-worthy" loading="lazy">
+                    <span class="card-gradient"></span>
+                    <span class="card-title">Binge-worthy</span>
+                </a>
+                <a class="card" href="#" aria-label="Critics' Choice">
+                    <img src="img/tab-content-2-2.png" alt="Critics' Choice" loading="lazy">
+                    <span class="card-gradient"></span>
+                    <span class="card-title">Critics' Choice</span>
+                </a>
+                <a class="card" href="#" aria-label="New Release">
+                    <img src="img/tab-content-2-3.png" alt="New Release" loading="lazy">
+                    <span class="card-gradient"></span>
+                    <span class="card-title">New Release</span>
+                </a>
+                <a class="card" href="#" aria-label="Award-Winning">
+                    <img src="img/tab-content-2-1.png" alt="Award-Winning" loading="lazy">
+                    <span class="card-gradient"></span>
+                    <span class="card-title">Award-Winning</span>
+                </a>
+                <a class="card" href="#" aria-label="Because you watched">
+                    <img src="img/tab-content-2-2.png" alt="Because you watched" loading="lazy">
+                    <span class="card-gradient"></span>
+                    <span class="card-title">Because you watched</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reasons Grid -->
+    <section class="reasons">
+        <div class="container">
+            <h2 style="padding-bottom: 20px;" class="text-center">Why join Netflix?</h2>
+            <div class="reason-grid">
+                <div class="reason-card">
+                    <div class="reason-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <h3>Instant Access</h3>
+                    <p>Start watching in seconds on any device, anytime.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon"><i class="fa-solid fa-cloud-arrow-down"></i></div>
+                    <h3>Downloads for Offline</h3>
+                    <p>Save your favorites and watch wherever you go.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon"><i class="fa-solid fa-user-shield"></i></div>
+                    <h3>Profiles & Controls</h3>
+                    <p>Create profiles and manage kids settings with ease.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon"><i class="fa-solid fa-globe"></i></div>
+                    <h3>Watch Everywhere</h3>
+                    <p>Enjoy on your TV, phone, tablet, and laptop without extra fees.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tabs for Feature Sections -->
+    <section class="tabs">
+        <div class="container tabs-header">
+            <button id="tab-tv" class="tab-item tab-border">Enjoy on your TV</button>
+            <button id="tab-download" class="tab-item">Download for offline</button>
+            <button id="tab-watch" class="tab-item">Watch everywhere</button>
+        </div>
+    </section>
+    <section class="tab-content">
+        <div class="container">
+            <div id="tab-tv-content" class="tab-content-item show">
+                <div class="feature-grid">
+                    <div class="feature-text">
+                        <h2>Enjoy on your TV</h2>
+                        <p class="text-lg">Watch on Smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players, and more.</p>
+                    </div>
+                    <div class="feature-media">
+                        <img src="img/tab-content-2-1.png" alt="Enjoy Netflix on your TV" loading="lazy" />
+                    </div>
+                </div>
+            </div>
+            <div id="tab-download-content" class="tab-content-item">
+                <div class="feature-grid reverse">
+                    <div class="feature-text">
+                        <h2>Download your shows to watch offline</h2>
+                        <p class="text-lg">Save your favorites easily and always have something to watch.</p>
+                    </div>
+                    <div class="feature-media">
+                        <img src="img/tab-content-2-2.png" alt="Download shows to watch offline" loading="lazy" />
+                    </div>
+                </div>
+            </div>
+            <div id="tab-watch-content" class="tab-content-item">
+                <div class="feature-grid">
+                    <div class="feature-text">
+                        <h2>Watch everywhere</h2>
+                        <p class="text-lg">Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV without paying more.</p>
+                    </div>
+                    <div class="feature-media">
+                        <img src="img/tab-content-2-3.png" alt="Watch on any device" loading="lazy" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plans Section -->
+    <section class="plans">
+        <div class="container">
+            <h2 class="text-center" style="padding-bottom: 20px;">Choose a plan that works for you</h2>
+            <div class="plan-grid">
+                <div class="plan-card">
+                    <div class="plan-badge">Most Affordable</div>
+                    <h3>Standard with ads</h3>
+                    <p class="price">$6.99 <span>/ month</span></p>
+                    <ul class="plan-list">
+                        <li><i class="fa-solid fa-check"></i> Full HD (1080p)</li>
+                        <li><i class="fa-solid fa-check"></i> 2 devices at a time</li>
+                        <li><i class="fa-solid fa-check"></i> Ad-supported</li>
+                    </ul>
+                    <button class="btn btn-lg">Get Standard with ads</button>
+                </div>
+                <div class="plan-card highlight">
+                    <div class="plan-badge">Best Value</div>
+                    <h3>Standard</h3>
+                    <p class="price">$15.49 <span>/ month</span></p>
+                    <ul class="plan-list">
+                        <li><i class="fa-solid fa-check"></i> Full HD (1080p)</li>
+                        <li><i class="fa-solid fa-check"></i> 2 devices at a time</li>
+                        <li><i class="fa-solid fa-check"></i> Downloads</li>
+                    </ul>
+                    <button class="btn btn-lg">Get Standard</button>
+                </div>
+                <div class="plan-card">
+                    <div class="plan-badge">Top Tier</div>
+                    <h3>Premium</h3>
+                    <p class="price">$22.99 <span>/ month</span></p>
+                    <ul class="plan-list">
+                        <li><i class="fa-solid fa-check"></i> Ultra HD (4K) + HDR</li>
+                        <li><i class="fa-solid fa-check"></i> 4 devices at a time</li>
+                        <li><i class="fa-solid fa-check"></i> Spatial Audio</li>
+                    </ul>
+                    <button class="btn btn-lg">Get Premium</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-inner">
+                <div class="cta-copy">
+                    <h3>Ready to watch?</h3>
+                    <p>Enter your email to create or restart your membership.</p>
+                </div>
+                <form class="email-form" id="banner-email-form">
+                    <input class="email-input" type="email" placeholder="Email address" aria-label="Email address" required>
+                    <button type="submit" class="btn btn-lg">Get Started <i class="fa-solid fa-chevron-right btn-icon"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="text-center">Frequently Asked Questions</h2>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-question" aria-expanded="false">
+                        What is Netflix?
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-answer" aria-hidden="true">
+                        <p>Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries, and more on thousands of internet-connected devices.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-question" aria-expanded="false">
+                        How much does Netflix cost?
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-answer" aria-hidden="true">
+                        <p>Plans start at just $6.99 a month. No extra costs, no contracts.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-question" aria-expanded="false">
+                        Where can I watch?
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-answer" aria-hidden="true">
+                        <p>Watch anywhere, anytime. Sign in with your account to watch instantly on the web at Netflix.com from your personal computer or on any internet-connected device.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-question" aria-expanded="false">
+                        Is Netflix good for kids?
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-answer" aria-hidden="true">
+                        <p>The Netflix Kids experience is included in your membership to give parents control while kids enjoy family-friendly TV shows and movies.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-cta text-center">
+                <p class="text-md">Ready to watch? Enter your email to create or restart your membership.</p>
+                <form class="email-form" id="faq-email-form">
+                    <input class="email-input" type="email" placeholder="Email address" aria-label="Email address" required>
+                    <button type="submit" class="btn btn-lg">Get Started <i class="fa-solid fa-chevron-right btn-icon"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer remains unchanged -->
+    <footer class="footer">
+        <p>Questions? Call 1-866-579-7172</p>
+        <div class="footer-cols">
+            <ul>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Investor Relations</a></li>
+                <li><a href="#">Ways To Watch</a></li>
+                <li><a href="#">Corporate Information</a></li>
+                <li><a href="#">Netflix Originals</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">Jobs</a></li>
+                <li><a href="#">Terms Of Use</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Account</a></li>
+                <li><a href="#">Redeem Gift Cards</a></li>
+                <li><a href="#">Privacy</a></li>
+                <li><a href="#">Speed Test</a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Media Center</a></li>
+                <li><a href="#">Buy Gift Cards</a></li>
+                <li><a href="#">Cookie Preferences</a></li>
+                <li><a href="#">Legal Notices</a></li>
+            </ul>
+        </div>
+
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
